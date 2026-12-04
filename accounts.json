@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "accounts": [
+    {
+      "username": "admin",
+      "enabled": true,
+      "iterations": 600000,
+      "salt": "0aebded3343e9c44d6a2e9f6c7b36375",
+      "hash": "5f4b4e4de3e9971851ac299368351c751e236ecf3c3ac4c393f87df557ad7ce8"
+    }
+  ]
+}

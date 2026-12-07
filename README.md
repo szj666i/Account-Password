@@ -1,4 +1,4 @@
-# 领卖助手 V3.1.2 · 账号授权版
+# 领卖助手 · 账号授权版
 
 ## 安装
 1. 解压 ZIP，打开 Chrome 的 chrome://extensions。
